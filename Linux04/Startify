@@ -1,0 +1,33 @@
+
+            __                __                
+    __   __/_/___ ___  ____  / /_  _______      
+    \ \ / / / __ `__ \/ __ \/ / / / / ___/      
+     \ V / / / / / / / /_/ / / /_/ (__  )       
+      \_/_/_/ /_/ /_/ ,___/_/\____/____/        
+                   /_/                          
+                                                
+    Keep It Simple, Stupid.                     
+
+   [e]  <empty buffer>
+
+   MRU
+
+   [0]   ~/CPP62/Linux04/word_count.c
+   [1]   ~/CPP62/Linux04/main.c
+   [2]   ~/.gdbinit
+   [3]   ~/1.c
+   [4]   ~/CPP62/Linux04/test2.c
+   [5]   ~/CPP62/Linux04/test.c
+   [6]   ~/a.txt
+   [7]   ~/1.cpp
+   [8]   ~/.vimrc
+   [9]   ~/.vim/plugged/YouCompleteMe/third_party/ycmd/ycmd/tests/clangd/testdata/basic.cpp
+
+   MRU /home/lawsam/CPP62/Linux04
+
+   [10]  word_count.c
+   [11]  main.c
+   [12]  test2.c
+   [13]  test.c
+
+   [q]  <quit>

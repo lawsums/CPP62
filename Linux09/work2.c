@@ -1,0 +1,42 @@
+#include "func.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+
+#define BUF_SIZE 4096
+
+int main(int argc, char* argv[])
+{
+    // ./2w_copy src dst 
+    if (argc != 3) {
+        error(1, 0, "Usage : %s src dst", argv[0]);
+    }
+
+    int src_fd, dst_fd;
+    ssize_t num_read;
+    char buffer[BUF_SIZE];
+    src_fd = open(argv[1], O_RDONLY);
+    if (src_fd == -1) {
+        error(1, errno, "open_src");
+    }
+    lseek(src_fd, 0, SEEK_SET);
+
+    dst_fd = open(argv[2], O_WRONLY | O_CREAT | O_TRUNC, 0666);
+    if (dst_fd == -1) {
+        error(1, errno, "open_dst");
+    }
+    
+    // 循环读取并写入
+    while ((num_read = read(src_fd, buffer, BUF_SIZE)) > 0) {
+        if ((write(dst_fd, buffer, BUF_SIZE)) != num_read) {
+            error(1, errno, "write");
+            close(src_fd);
+            close(dst_fd);
+        }
+    }
+
+    // 关闭文件
+
+    return 0;
+}
+
